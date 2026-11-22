@@ -30,7 +30,7 @@
     "desc": "Резидент Ивел 4 Ремейк – экшен от третьего лица, который предлагает вновь отправиться на просторы культовой истории про борьбу с зомби. В этой игре вам предстоит сыграть за легендарного агента по имени Леон Кеннеди и попытаться спасти дочь президента. Абсолютно все задания, которые поручались этому агенту он выполнял безупречно и быстро, но на этот раз ему предстоит столкнуться с совершенно новым ужасом, о котором никто и не подозревал. А чтобы помочь Леону спасти дочь президента, вам остается всего лишь скачать торрент Резидент Ивел 4 Ремейк на ПК и после этого можно отправляться в увлекательное приключение.",
     "reqs": { "os": "Windows 10/11", "cpu": "Ryzen 3 1200 / Intel Core i5-7500", "ram": "8 GB", "gpu": "Radeon RX 560 / GeForce GTX 1050Ti", "space": "59 GB" },
     "directUrl": "",
-    "magnet": "magnet:?xt=urn:btih:85C8B03F926DAAE3F8CE23EA8EE6172BEB7575E1&xl=64103738381&dn=Resident.Evil.4.%282023%29-InsaneRamZes.torrent&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fpk%3D4b5a33504a4622b75620bb987d5fde34&tr=http%3A%2F%2Fretracker.local%2Fannounce",
+    "magnet": "magnet:?xt=urn:btih:85c8b03f926daae3f8ce23ea8ee6172beb7575e1&dn=rutor.info_Resident+Evil+4+-+Deluxe+Edition+%5Bbuild+11025382+%2B+DLCs%5D+%282023%29+PC+%7C+Portable&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
     "img": "https://raw.githubusercontent.com/thedmitryyy-cyber/covers/refs/heads/main/re4.jpg",
     "screenshots": [
       "https://github.com/thedmitryyy-cyber/covers/blob/main/re4dop.png?raw=true",
