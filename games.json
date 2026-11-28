@@ -231,7 +231,7 @@
   {
     "id": "st2",
     "name": "STALKER 2 Heart of Chornobyl",
-    "exeName": "Stalker2.exe",
+    "exeName": "Stalker2-Win64-Shipping.exe",
     "year": "2024",
     "desc": "Сталкер 2: Сердце Чернобыля — шутер с элементами выживания и RPG от GSC Game World, действие которого разворачивается в Чернобыльской аномальной Зоне. Мрачный научно-фантастический открытый мир, ценный хабар и путь к самому центру Зоны",
     "reqs": { "os": "Windows 10/11 (64-bit)", "cpu": "Intel Core i7-7700K / AMD Ryzen 5 1600X", "ram": "16 GB", "gpu": "GeForce GTX 1060 6GB / Radeon RX 580 8GB", "space": "202 GB" },
