@@ -1090,6 +1090,23 @@
     ]
   },
   {
+    "id": "onim",
+    "name": "Onimusha: Way of the Sword",
+    "exeName": "OnimushaWotS.exe",
+    "crackname": "Crack [RUNE].rar",
+    "crackdest": "Onimusha Way of the Sword",
+    "year": "2026",
+    "desc": "Onimusha: Way of the Sword — новая глава легендарной серии от Capcom, переносящая вас в Киото периода Эдо, окутанный жуткими облаками Злобы. Мрачная фэнтезийная история, кровопролитные битвы и охота на демонов гэмма. Пылкий молодой самурай прибывает в Киото, чтобы доказать, что ему нет равных на пути меча, но неожиданный поворот событий меняет всё. Вся его жизнь — череда кровавых и суровых боёв, а образ героя создан на основе внешности и манеры легендарного японского актёра Тосиро Мифунэ.",
+    "reqs": { "os": "Windows 10/11 (64-bit)", "cpu": "Intel Core i5-8400", "ram": "16 GB", "gpu": "Nvidia GTX 1660", "space": "56 GB" },
+    "magnet": "magnet:?xt=urn:btih:5B9CAC82BA822DE27500AEB8FB0516B961747F48&xl=60233916345&dn=Onimusha+Way+of+the+Sword+%282026%29.torrent&tr=http%3A%2F%2Fgmt-max.org%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.peerfect.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ilibr.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.0x7c0.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftr4ck3r.duckdns.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftorrentclub.online%3A54123%2Fannounce",
+    "img": "https://github.com/thedmitryyy-cyber/covers/blob/main/onim.png?raw=true",
+    "screenshots": [
+      "https://github.com/thedmitryyy-cyber/covers/blob/main/onimdop.jpg?raw=true",
+      "https://github.com/thedmitryyy-cyber/covers/blob/main/onimdop2.jpg?raw=true",
+      "https://github.com/thedmitryyy-cyber/covers/blob/main/onimdop3.jpg?raw=true"
+    ]
+  },
+  {
     "id": "metroex",
     "name": "Metro Exodus",
     "exeName": "MetroExodus.exe",
