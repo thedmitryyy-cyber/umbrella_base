@@ -1075,6 +1075,21 @@
     ]
   },
   {
+    "id": "subn",
+    "name": "Subnautica 2",
+    "exeName": "Subnautica2.exe",
+    "year": "2026",
+    "desc": "Subnautica 2 – настало время для новых приключений в стиле выживания в открытом море от создателей первой части! Так что погрузитесь с головой в одиночное или совместное прохождение. Неважно. Отправьтесь навстречу исследованиям красочных биомов и параллельно откройте немало существ. Крафтите транспорт, полезные инструменты и даже базы, ради своего выживания в этом странном инопланетном мире. Справитесь?",
+    "reqs": { "os": "Windows 10/11 (64-bit)", "cpu": "Intel Core i5-8400", "ram": "12 GB", "gpu": "Nvidia GTX 1660", "space": "15 GB" },
+    "magnet": "magnet:?xt=urn:btih:f6e8a35d0984599348379a6f0575de6cce00b3af&dn=Subnautica.2-InsaneRamZes&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann&tr=http%3A%2F%2Fretracker.local%2Fannounce",
+    "img": "https://github.com/thedmitryyy-cyber/covers/blob/main/subn.jpg?raw=true",
+    "screenshots": [
+      "https://github.com/thedmitryyy-cyber/covers/blob/main/subndop.jpg?raw=true",
+      "https://github.com/thedmitryyy-cyber/covers/blob/main/subndop2.jpg?raw=true",
+      "https://github.com/thedmitryyy-cyber/covers/blob/main/subndop3.jpg?raw=true"
+    ]
+  },
+  {
     "id": "metroex",
     "name": "Metro Exodus",
     "exeName": "MetroExodus.exe",
